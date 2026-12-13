@@ -1,41 +1,13 @@
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg">
-  <img alt="Daniel Tan" src="./hero-light.svg">
-</picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg"><img alt="Daniel Tan, software engineer and designer. A black pixel cat knocks the contribution graph off the table, then naps on the pile" src="./activity-light.svg"></picture></p>
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bar-about-dark.svg">
-  <img alt="bar-about" src="./bar-about-light.svg">
-</picture><br /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
-  <img alt="daniel@danielrltan" src="./profile-light.svg">
-</picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./head-stack-dark.svg"><img alt="stack" src="./head-stack-light.svg" height="38"></picture></p>
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bar-now-dark.svg">
-  <img alt="bar-now" src="./bar-now-light.svg">
-</picture><br /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./panel-now-dark.svg">
-  <img alt="panel-now" src="./panel-now-light.svg">
-</picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-react-dark.svg"><img alt="React" src="./stack-react-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-typescript-dark.svg"><img alt="TypeScript" src="./stack-typescript-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-three-js-dark.svg"><img alt="Three.js" src="./stack-three-js-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-r3f-dark.svg"><img alt="R3F" src="./stack-r3f-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-python-dark.svg"><img alt="Python" src="./stack-python-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-fastapi-dark.svg"><img alt="FastAPI" src="./stack-fastapi-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-gsap-dark.svg"><img alt="GSAP" src="./stack-gsap-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-blender-dark.svg"><img alt="Blender" src="./stack-blender-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-figma-dark.svg"><img alt="Figma" src="./stack-figma-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-mongodb-dark.svg"><img alt="MongoDB" src="./stack-mongodb-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-docker-dark.svg"><img alt="Docker" src="./stack-docker-light.svg" width="128"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./stack-glsl-dark.svg"><img alt="GLSL" src="./stack-glsl-light.svg" width="128"></picture></p>
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bar-stack-dark.svg">
-  <img alt="bar-stack" src="./bar-stack-light.svg">
-</picture><br /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./panel-stack-dark.svg">
-  <img alt="panel-stack" src="./panel-stack-light.svg">
-</picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./head-fun-facts-dark.svg"><img alt="fun facts" src="./head-fun-facts-light.svg" height="38"></picture></p>
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bar-contributions-dark.svg">
-  <img alt="bar-contributions" src="./bar-contributions-light.svg">
-</picture><br /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./panel-activity-dark.svg">
-  <img alt="panel-activity" src="./panel-activity-light.svg">
-</picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-belt-dark.svg"><img alt="2nd Dan taekwondo" src="./fact-belt-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-glove-dark.svg"><img alt="Kickboxing" src="./fact-glove-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-ski-dark.svg"><img alt="Skiing" src="./fact-ski-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-piano-dark.svg"><img alt="Piano" src="./fact-piano-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-yarn-dark.svg"><img alt="Crochet" src="./fact-yarn-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-key-dark.svg"><img alt="Speed typing" src="./fact-key-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-car-dark.svg"><img alt="Cars and driving" src="./fact-car-light.svg" width="198"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./fact-medal-dark.svg"><img alt="#25 on product hunt" src="./fact-medal-light.svg" width="198"></picture></p>
 
-<p align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./bar-reach-dark.svg">
-  <img alt="bar-reach" src="./bar-reach-light.svg">
-</picture><br /><a href="https://danielrltan.com"><img alt="btn-website" src="./btn-website.svg"></a><a href="mailto:hello@danielrltan.com"><img alt="btn-email" src="./btn-email.svg"></a><a href="https://linkedin.com/in/danielrltan"><img alt="btn-linkedin" src="./btn-linkedin.svg"></a><a href="https://github.com/danielrltan"><img alt="btn-github" src="./btn-github.svg"></a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./head-say-hi-dark.svg"><img alt="say hi" src="./head-say-hi-light.svg" height="38"></picture></p>
+
+<p align="center"><a href="https://danielrltan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./key-site-dark.svg"><img alt="danielrltan.com" src="./key-site-light.svg" width="180"></picture></a><a href="mailto:hello@danielrltan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./key-email-dark.svg"><img alt="email" src="./key-email-light.svg" width="72"></picture></a><a href="https://www.linkedin.com/in/danielrltan"><picture><source media="(prefers-color-scheme: dark)" srcset="./key-linkedin-dark.svg"><img alt="LinkedIn" src="./key-linkedin-light.svg" width="72"></picture></a><a href="https://x.com/danielrltan"><picture><source media="(prefers-color-scheme: dark)" srcset="./key-x-dark.svg"><img alt="X" src="./key-x-light.svg" width="72"></picture></a><a href="https://www.pinterest.com/danrlt"><picture><source media="(prefers-color-scheme: dark)" srcset="./key-pinterest-dark.svg"><img alt="Pinterest" src="./key-pinterest-light.svg" width="72"></picture></a></p>
