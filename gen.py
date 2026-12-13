@@ -136,6 +136,38 @@ FLOOR = 632
 H_ACT = 794
 
 
+def level_pile(cells, ncols, W=6):
+    stacks = {}
+    for c in cells:
+        stacks.setdefault(c[4], []).append(c)
+    n = len(cells)
+    if n < W:
+        return stacks, max(0, ncols - W), max((len(v) for v in stacks.values()), default=0)
+    h = lambda b: len(stacks.get(b, []))
+    H = max(1, min(max(h(b) for b in stacks), n // W))
+    s = max(range(ncols - W + 1), key=lambda s: (sum(min(h(b), H) for b in range(s, s + W)), s))
+    win = set(range(s, s + W))
+    dist = lambda b: min(abs(b - s), abs(b - (s + W - 1)))
+    movers = []
+    for b, st in stacks.items():
+        st.sort(key=lambda c: c[3])
+        movers += st[H:]
+        del st[H:]
+    deficit = sum(H - h(b) for b in win)
+    while len(movers) < deficit:
+        b = max((b for b in stacks if b not in win and stacks[b]), key=lambda b: (h(b), -dist(b)))
+        movers.append(stacks[b].pop())
+    movers.sort(key=lambda c: c[3], reverse=True)
+    for b in sorted(win):
+        st = stacks.setdefault(b, [])
+        while len(st) < H:
+            st.append(movers.pop())
+    for c in movers:
+        b = min((b for b in range(ncols) if b not in win and h(b) < H), key=lambda b: (h(b), dist(b)))
+        stacks.setdefault(b, []).append(c)
+    return stacks, s, H
+
+
 def activity(cal, sig, label, stats, th):
     th = "hero"
     S = sprites()
@@ -155,9 +187,8 @@ def activity(cal, sig, label, stats, th):
     def land(u):
         cand = [b for b in (u, u - 1, u + 1, u - 2, u + 2) if 0 <= b < len(cal)]
         best = min(cand, key=lambda b: (buckets.get(b, 0) + abs(b - u) * 0.6, abs(b - u)))
-        h = buckets.get(best, 0)
-        buckets[best] = h + 1
-        return X0 + best * PITCH + (jitter(u, h) - 0.5) * 6, FLOOR - (h + 1) * 17
+        buckets[best] = buckets.get(best, 0) + 1
+        return best
 
     for u in cols:
         target = X0 + u * PITCH + CELL / 2 - 17 * PX + PX / 2
@@ -173,17 +204,20 @@ def activity(cal, sig, label, stats, th):
         hit = tt + swat_t * 0.5
         rows = [v for v in range(len(cal[u]) - 1, -1, -1) if cal[u][v]]
         for k, v in enumerate(rows):
-            lx, ly = land(u)
-            cells.append((u, v, cal[u][v], hit + k * drop_gap, lx, ly))
+            cells.append([u, v, cal[u][v], hit + k * drop_gap, land(u)])
         tt += swat_t
         tail = max(after_t, len(rows) * drop_gap)
         states.append((tt, tt + tail, "sit"))
         tt += tail
         events.append((tt, x, cat_y))
 
-    top_b = max(buckets, key=lambda b: (buckets[b], b)) if buckets else len(cal) - 1
-    pile_top = FLOOR - buckets.get(top_b, 0) * 17
-    end_x = min(X0 + top_b * PITCH + CELL / 2 - 10 * PX, 1200 - CAT_W - 10)
+    stacks, plateau, H = level_pile(cells, len(cal))
+    cells = []
+    for bk, st in stacks.items():
+        for lvl, c in enumerate(sorted(st, key=lambda c: c[3])):
+            cells.append((c[0], c[1], c[2], c[3], X0 + bk * PITCH + (jitter(c[0], c[1]) - 0.5) * 6, FLOOR - (lvl + 1) * 17))
+    end_x = X0 + plateau * PITCH + 1
+    pile_top = FLOOR - H * 17
     tt += 0.3
     states.append((tt - 0.3, tt, "sit"))
     events.append((tt, x, cat_y))
